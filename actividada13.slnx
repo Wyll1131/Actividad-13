@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="codigo 1/codigo 1.vcxproj" Id="35237b1c-11bb-4334-b49b-b935998b680f" />
+  <Project Path="Codigo 10/Codigo 10.vcxproj" Id="3093fe92-5621-4ebf-9e28-bb277b3635e8" />
+  <Project Path="Codigo 2/Codigo 2.vcxproj" Id="bcc575de-c754-4354-a3ce-a8e995ea6ed4" />
+  <Project Path="Codigo 3/Codigo 3.vcxproj" Id="dd784cdf-b674-4609-8f04-75283195a66c" />
+  <Project Path="Codigo 4/Codigo 4.vcxproj" Id="f31c5bed-1065-4893-8c94-0ba5d8763fa3" />
+  <Project Path="Codigo 5/Codigo 5.vcxproj" Id="620b9c8c-b193-44e6-83d6-63a0d3469921" />
+  <Project Path="Codigo 6/Codigo 6.vcxproj" Id="4af7f371-eb92-4b9c-9dc3-f7ddc925800f" />
+  <Project Path="Codigo 7/Codigo 7.vcxproj" Id="4c628690-376e-4597-9e14-be1fab61e4c2" />
+  <Project Path="Codigo 8/Codigo 8.vcxproj" Id="d1511b55-b915-4d91-8622-771667a232cc" />
+  <Project Path="Codigo 9/Codigo 9.vcxproj" Id="652aab50-9dcf-4f97-aed8-1056d9710878" />
+</Solution>
